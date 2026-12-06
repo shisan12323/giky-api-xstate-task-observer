@@ -1,0 +1,15 @@
+{
+  "name": "giky-api-xstate-task-observer",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "xstate": "5.33.4"
+  }
+}
